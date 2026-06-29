@@ -1,0 +1,58 @@
+export const locations = [
+  {
+    id: "tribeca",
+    name: "FORMA Tribeca",
+    city: "New York",
+    address: "54 Murray St, New York, NY",
+    hours: "Mon–Fri 5am–10pm · Sat–Sun 7am–8pm",
+    tags: ["Pilates Studio", "Spa", "Pool"],
+    image: "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1200&auto=format&fit=crop",
+  },
+  {
+    id: "midtown",
+    name: "FORMA Midtown",
+    city: "New York",
+    address: "315 Park Ave S, New York, NY",
+    hours: "Mon–Fri 5am–11pm · Sat–Sun 7am–8pm",
+    tags: ["Basketball Court", "Sauna", "Rooftop"],
+    image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop",
+  },
+  {
+    id: "venice",
+    name: "FORMA Venice Beach",
+    city: "Los Angeles",
+    address: "1100 Abbot Kinney Blvd, Venice, CA",
+    hours: "Mon–Fri 5am–10pm · Sat–Sun 7am–8pm",
+    tags: ["Outdoor Deck", "Pilates Studio", "Juice Bar"],
+    image: "https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1200&auto=format&fit=crop",
+  },
+  {
+    id: "westloop",
+    name: "FORMA West Loop",
+    city: "Chicago",
+    address: "210 N Carpenter St, Chicago, IL",
+    hours: "Mon–Fri 5am–10pm · Sat–Sun 7am–7pm",
+    tags: ["Spa", "Recovery Lounge", "Sauna"],
+    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop",
+  },
+  {
+    id: "southbeach",
+    name: "FORMA South Beach",
+    city: "Miami",
+    address: "1601 Collins Ave, Miami Beach, FL",
+    hours: "Mon–Fri 5am–10pm · Sat–Sun 7am–8pm",
+    tags: ["Pool", "Outdoor Deck", "Spa"],
+    image: "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?q=80&w=1200&auto=format&fit=crop",
+  },
+  {
+    id: "pacificheights",
+    name: "FORMA Pacific Heights",
+    city: "San Francisco",
+    address: "1881 Fillmore St, San Francisco, CA",
+    hours: "Mon–Fri 5am–10pm · Sat–Sun 7am–7pm",
+    tags: ["Pilates Studio", "Sauna", "Cafe"],
+    image: "https://images.unsplash.com/photo-1558611848-73f7eb4001a1?q=80&w=1200&auto=format&fit=crop",
+  },
+];
+
+export const cities = ["All Cities", ...Array.from(new Set(locations.map((l) => l.city)))];
